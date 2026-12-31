@@ -1,5 +1,3 @@
-# This is my temporary change
-
 def add(a, b):
     return a + b
 
